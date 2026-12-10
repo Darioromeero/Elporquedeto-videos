@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La skill de El Porqué de Tó · Vídeos virales con IA en piloto automático</title>
+<meta name="description" content="La skill de Claude con la que @elporquedeto pasó de 202 a 5.678 seguidores en poco más de un día. Busca virales, escribe el guion, pone la voz, monta el vídeo y lo publica. Apúntate a la lista de espera.">
+<meta property="og:title" content="La skill que hace los vídeos de El Porqué de Tó">
+<meta property="og:description" content="De 202 a 5.678 seguidores en poco más de un día. Un reel con 872.000 vistas. Hecho todo con esta skill.">
+<meta property="og:image" content="logo.jpg">
+<link rel="icon" href="logo.jpg">
+<style>
+:root{--fondo:#03121a;--fondo2:#072230;--tarjeta:#0b2c3b;--texto:#eaf4f4;--suave:#9fb9c0;--amarillo:#ffd23f;--verde:#3ee08f;--borde:#16445a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fondo);color:var(--texto);line-height:1.55;font-size:17px}
+a{color:var(--amarillo)}
+.envoltura{max-width:1040px;margin:0 auto;padding:0 20px}
+header{padding:18px 0}
+header .envoltura{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.marca{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none;color:var(--texto)}
+.marca img{width:38px;height:38px;border-radius:50%}
+.btn{display:inline-block;background:var(--amarillo);color:#13110a;font-weight:800;text-decoration:none;padding:15px 26px;border-radius:14px;font-size:1.05rem;box-shadow:0 6px 0 #b8901a;transition:transform .1s}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #b8901a}
+.btn.peq{padding:9px 16px;font-size:.92rem;box-shadow:0 4px 0 #b8901a}
+.heroe{padding:40px 0 56px;background:radial-gradient(ellipse at 50% 0%,#0e3a4d 0%,var(--fondo) 70%)}
+.etiqueta{display:inline-block;background:rgba(62,224,143,.12);color:var(--verde);border:1px solid rgba(62,224,143,.4);padding:6px 12px;border-radius:999px;font-size:.85rem;font-weight:700;letter-spacing:.02em}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.08;margin:18px 0 16px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--amarillo)}
+.sub{font-size:1.15rem;color:var(--suave);max-width:680px;margin:0 0 28px}
+.nota-cta{font-size:.9rem;color:var(--suave);margin-top:14px}
+.cifras{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+.cifra{background:var(--tarjeta);border:1px solid var(--borde);border-radius:18px;padding:18px 16px}
+.cifra b{display:block;font-size:clamp(1.6rem,4vw,2.3rem);color:var(--amarillo);line-height:1.1}
+.cifra span{color:var(--suave);font-size:.92rem}
+section{padding:56px 0}
+section.alt{background:var(--fondo2)}
+h2{font-size:clamp(1.6rem,4.5vw,2.3rem);line-height:1.15;margin:0 0 12px;letter-spacing:-.01em}
+.intro{color:var(--suave);max-width:700px;margin:0 0 30px}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;counter-reset:paso}
+.paso{background:var(--tarjeta);border:1px solid var(--borde);border-radius:18px;padding:22px 20px;position:relative}
+.paso:before{counter-increment:paso;content:counter(paso);position:absolute;top:-14px;left:18px;background:var(--amarillo);color:#13110a;font-weight:900;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:.95rem}
+.paso h3{margin:6px 0 6px;font-size:1.08rem}
+.paso p{margin:0;color:var(--suave);font-size:.95rem}
+.lista{display:grid;grid-template-columns:1fr 1fr;gap:12px 28px;padding:0;margin:0;list-style:none}
+.lista li{padding-left:34px;position:relative}
+.lista li:before{content:"✓";position:absolute;left:0;top:0;color:#03121a;background:var(--verde);width:22px;height:22px;border-radius:6px;display:grid;place-items:center;font-weight:900;font-size:.8rem;margin-top:3px}
+.lista li b{display:block}
+.lista li span{color:var(--suave);font-size:.95rem}
+.dos{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.caja{background:var(--tarjeta);border:1px solid var(--borde);border-radius:18px;padding:24px}
+.caja h3{margin:0 0 10px}
+.caja ul{margin:0;padding-left:20px;color:var(--suave)}
+.caja ul li{margin:6px 0}
+.caja.si h3{color:var(--verde)}
+.caja.no h3{color:#ff8a7a}
+.precio{text-align:center;background:linear-gradient(180deg,#0e3a4d,var(--tarjeta));border:2px solid var(--amarillo);border-radius:24px;padding:36px 22px;max-width:560px;margin:0 auto}
+.precio .num{font-size:3.6rem;font-weight:900;color:var(--amarillo);line-height:1}
+.precio .num small{font-size:1.1rem;color:var(--suave);font-weight:600}
+.precio p{color:var(--suave);margin:10px 0 24px}
+.requisitos{margin-top:28px;font-size:.95rem;color:var(--suave)}
+details{background:var(--tarjeta);border:1px solid var(--borde);border-radius:14px;padding:16px 18px;margin:10px 0}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--suave);margin:10px 0 0}
+footer{padding:30px 0 50px;color:var(--suave);font-size:.88rem;text-align:center}
+@media (max-width:780px){
+  .cifras{grid-template-columns:1fr 1fr}
+  .pasos,.lista,.dos{grid-template-columns:1fr}
+  .pasos{gap:24px}
+  header .btn.peq{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="envoltura">
+    <a class="marca" href="#"><img src="logo.jpg" alt="">El Porqué de Tó</a>
+    <a class="btn peq" href="#lista">Lista de espera</a>
+  </div>
+</header>
+
+<div class="heroe">
+  <div class="envoltura">
+    <span class="etiqueta">● Próximamente · plazas de lanzamiento limitadas</span>
+    <h1>La skill de IA que hace mis vídeos virales <em>mientras duermo</em>.</h1>
+    <p class="sub">Con ella @elporquedeto pasó de <b>202 a 5.678 seguidores</b> en poco más de un día. Busca lo que está funcionando, escribe el guion, pone la voz, monta el vídeo animado y lo publica. Tú solo revisas.</p>
+    <a class="btn" href="#lista">Quiero entrar en la lista de espera</a>
+    <p class="nota-cta">Sin compromiso. Te aviso antes que a nadie y con precio de lanzamiento.</p>
+
+    <div class="cifras">
+      <div class="cifra"><b>872.000</b><span>vistas en un solo reel</span></div>
+      <div class="cifra"><b>20.208</b><span>veces compartido</span></div>
+      <div class="cifra"><b>×28</b><span>seguidores en poco más de un día</span></div>
+      <div class="cifra"><b>3 al día</b><span>vídeos nuevos, sin tocar un editor</span></div>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="envoltura">
+    <h2>Así trabaja cada noche</h2>
+    <p class="intro">Es la misma skill que uso yo para mi canal, con todo lo que he aprendido a base de probar. Funciona con Claude y la dejas en piloto automático.</p>
+    <div class="pasos">
+      <div class="paso"><h3>Busca virales</h3><p>Rastrea lo que está petando en Instagram, TikTok y YouTube y mide qué funciona en tu propia cuenta.</p></div>
+      <div class="paso"><h3>Escribe el guion</h3><p>Gancho en los primeros 3 segundos, datos comprobados y un cierre que hace que lo compartan.</p></div>
+      <div class="paso"><h3>Pone la voz</h3><p>Voz natural con ElevenLabs, preparada para que entone como una persona y no como un robot.</p></div>
+      <div class="paso"><h3>Monta el vídeo</h3><p>Dibujos animados hechos con código: sin fotos de pago, sin plantillas que se repiten.</p></div>
+      <div class="paso"><h3>Portada y textos</h3><p>Rótulo, portada, descripción y hashtags. Y quita los metadatos antes de subir.</p></div>
+      <div class="paso"><h3>Publica y aprende</h3><p>Sube a Instagram y YouTube en las mejores horas, prueba versiones B y apunta qué gana.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="envoltura">
+    <h2>Qué te llevas</h2>
+    <p class="intro">Todo listo para instalar en tu cuenta de Claude, con una guía paso a paso para que no te pierdas.</p>
+    <ul class="lista">
+      <li><b>La skill completa</b><span>El ciclo diario entero: buscar, crear, publicar y medir.</span></li>
+      <li><b>La «biblia» de guiones</b><span>Plantilla, ganchos que funcionan y los errores que hunden un vídeo.</span></li>
+      <li><b>Plantillas de vídeo animado</b><span>Escenas, rótulos y estilo visual listos para cambiar a tu marca.</span></li>
+      <li><b>Scripts de voz y publicación</b><span>Voz con ElevenLabs, subida a Instagram y YouTube, reels de prueba.</span></li>
+      <li><b>Guía de instalación</b><span>Cómo conectar ElevenLabs, tu app de Meta y GitHub, sin saber programar.</span></li>
+      <li><b>Actualizaciones</b><span>Cuando mejoro algo en mi canal, te llega la nueva versión.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="envoltura">
+    <h2>¿Es para ti?</h2>
+    <p class="intro">Prefiero que no la compres si no te va a servir.</p>
+    <div class="dos">
+      <div class="caja si">
+        <h3>Sí, si…</h3>
+        <ul>
+          <li>Quieres un canal de vídeos cortos y no tienes tiempo para editar.</li>
+          <li>Haces contenido de curiosidades, divulgación, consejos o noticias.</li>
+          <li>Te apañas siguiendo una guía paso a paso.</li>
+          <li>Quieres probar mucho y quedarte con lo que funciona.</li>
+        </ul>
+      </div>
+      <div class="caja no">
+        <h3>No, si…</h3>
+        <ul>
+          <li>Buscas un botón mágico que haga dinero solo.</li>
+          <li>No quieres pagar ninguna herramienta (la voz y Claude se pagan aparte).</li>
+          <li>Tu contenido es de salir tú en cámara.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="lista">
+  <div class="envoltura">
+    <div class="precio">
+      <span class="etiqueta">Precio de lanzamiento previsto</span>
+      <div class="num" style="margin-top:16px">39 € <small>pago único</small></div>
+      <p>La venta todavía no está abierta. Apúntate y te escribo el primero cuando salga, con el precio de lanzamiento.</p>
+      <a class="btn" href="https://ig.me/m/elporquedeto" target="_blank" rel="noopener">Escríbeme «SKILL» por Instagram</a>
+      <p class="nota-cta" style="margin:14px 0 0">Se abre un mensaje directo a @elporquedeto. Solo tienes que escribir SKILL.</p>
+    </div>
+    <p class="requisitos" style="text-align:center"><b>Qué necesitas aparte:</b> una suscripción de Claude que permita usar skills y Claude Code, tu cuenta de ElevenLabs para la voz, tu propia app de Meta para publicar en Instagram y una cuenta gratuita de GitHub.</p>
+  </div>
+</section>
+
+<section>
+  <div class="envoltura" style="max-width:760px">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Necesito saber programar?</summary><p>No. La skill la usa Claude por ti. Lo único técnico es conectar tus cuentas una vez, y la guía te lleva paso a paso.</p></details>
+    <details><summary>¿Cuánto cuesta mantenerlo cada mes?</summary><p>La skill se paga una vez. Aparte pagas tu plan de Claude y tu plan de ElevenLabs para la voz. Instagram, YouTube y GitHub son gratis.</p></details>
+    <details><summary>¿Funciona en cualquier idioma o temática?</summary><p>Está pensada en español y para vídeos explicativos de 35 a 50 segundos. Puedes cambiar la marca, los colores, la voz y los temas.</p></details>
+    <details><summary>¿Me garantiza que mis vídeos se hagan virales?</summary><p>No, y desconfía de quien te lo prometa. Te da el mismo sistema con el que trabajo yo y los datos de lo que ha funcionado. Los resultados dependen de tu tema, tu constancia y del algoritmo.</p></details>
+    <details><summary>¿Publica también en TikTok?</summary><p>Te deja el vídeo, la portada y los textos de TikTok listos, pero la subida a TikTok la haces tú a mano.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="envoltura">
+    <p>El Porqué de Tó · @elporquedeto en Instagram, YouTube y TikTok</p>
+    <p><a href="../privacidad.html">Política de privacidad</a> · <a href="../condiciones.html">Condiciones</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
