@@ -52,6 +52,18 @@ section{padding:90px 0}
 .precio-heroe{margin-top:22px;font-size:2.4rem;font-weight:700;letter-spacing:-.03em;line-height:1}
 .precio-heroe small{display:block;font-size:1.1rem;color:var(--suave);font-weight:500;letter-spacing:0;margin-top:6px}
 
+.mini-planes{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:6px}
+.mini{position:relative;display:flex;flex-direction:column;text-decoration:none;background:var(--tarjeta);border:1px solid var(--borde);border-radius:24px;padding:20px 18px}
+.mini.top{border:1.5px solid var(--lima);box-shadow:0 0 40px rgba(200,255,60,.18);background:linear-gradient(180deg,#171a10,var(--tarjeta))}
+.mini .etq{position:absolute;top:-12px;left:16px;font-size:.75rem}
+.mini .mn{font-weight:700;font-size:1rem}
+.mini .mc{font-size:2.6rem;font-weight:700;letter-spacing:-.04em;line-height:1.05;margin:6px 0 8px}
+.mini.top .mc{color:var(--lima)}
+.mini .md{color:var(--suave);font-size:.92rem;line-height:1.35;flex:1}
+.mini .mb{margin-top:14px;text-align:center;border-radius:999px;padding:12px;font-weight:700;border:2px solid var(--borde)}
+.mini.top .mb{background:var(--lima);color:#0a0a0c;border-color:var(--lima)}
+.pago-nota{color:var(--suave);font-size:.95rem;margin:14px 0 0}
+.pago-nota a{color:var(--lima)}
 .mosaico{columns:3;column-gap:14px}
 .mosaico .vid{break-inside:avoid;margin-bottom:14px}
 .vid{position:relative;border-radius:22px;overflow:hidden;background:#000;cursor:pointer;aspect-ratio:9/16;display:block}
@@ -117,6 +129,7 @@ details p{color:var(--suave);margin:14px 0 0;font-size:1.05rem}
 footer{color:var(--suave);text-align:center;font-size:.9rem;padding:40px 20px;border-top:1px solid var(--borde)}
 footer a{color:var(--texto)}
 
+.barra{transition:transform .3s,opacity .3s}.barra.oculta{transform:translateY(120%);opacity:0}
 .barra{position:fixed;left:0;right:0;bottom:0;z-index:20;padding:12px 16px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(transparent,rgba(10,10,12,.92) 35%)}
 .barra .btn{width:100%;max-width:640px;margin:0 auto;display:flex;padding:20px;font-size:1.2rem}
 
@@ -128,6 +141,10 @@ footer a{color:var(--texto)}
   .dos{gap:10px}
   .plan.top{order:-1}
   section{padding:70px 0}
+  .heroe .pildora.ocultar-movil{display:none}
+  .heroe .sub{margin:18px 0 18px;font-size:1.2rem}
+  .heroe .pildoras{margin-bottom:24px}
+  .heroe h1{font-size:2.9rem}
 }
 </style>
 </head>
@@ -146,11 +163,25 @@ footer a{color:var(--texto)}
     <div class="pildoras">
       <span class="pildora"><span class="punto"></span>Claude o Codex</span>
       <span class="pildora"><span class="punto r"></span>Cualquier voz</span>
-      <span class="pildora"><span class="punto"></span>Instagram y YouTube</span>
-      <span class="pildora"><span class="punto r"></span>Sin salir en cámara</span>
+      <span class="pildora ocultar-movil"><span class="punto"></span>Instagram y YouTube</span>
+      <span class="pildora ocultar-movil"><span class="punto r"></span>Sin salir en cámara</span>
     </div>
-    <a class="btn" href="#precios">Quiero la skill</a>
-    <div class="precio-heroe">desde 39 €<small>Pago único · acceso inmediato</small></div>
+    <div class="mini-planes">
+      <a class="mini" href="#comprar-videos">
+        <span class="mn">Skill Vídeos</span>
+        <span class="mc">39 €</span>
+        <span class="md">Crea tus vídeos automáticamente.</span>
+        <span class="mb">Lo quiero</span>
+      </a>
+      <a class="mini top" href="#comprar-piloto">
+        <span class="etq">El que uso yo</span>
+        <span class="mn">Piloto automático</span>
+        <span class="mc">89 €</span>
+        <span class="md">Crea los vídeos y además publica y gestiona tu Instagram por ti.</span>
+        <span class="mb">Lo quiero</span>
+      </a>
+    </div>
+    <p class="pago-nota">Pago único · acceso inmediato · <a href="#precios">ver qué incluye cada uno</a></p>
   </div>
   <div class="mosaico">
     <div class="vid" data-src="../videos/permiso-hospital-B.mp4"><img src="img/permiso-hospital-B.jpg" alt=""><span class="play"></span></div>
@@ -172,6 +203,45 @@ footer a{color:var(--texto)}
       <div class="dato"><b>3 al día</b><span>vídeos nuevos, sin tocar un editor</span></div>
     </div>
     <p class="nota">Datos públicos de @elporquedeto. No te prometemos vistas: te damos el sistema y el formato.</p>
+  </div>
+</section>
+
+<section id="precios">
+  <div class="env centro">
+    <p class="antetitulo">Compara</p>
+    <h2>¿Cuál es <span class="lima">para ti?</span></h2>
+    <div class="planes">
+      <div class="plan">
+        <div class="nombre">Skill Vídeos</div>
+        <p class="desc">Para crear tus vídeos con tu IA.</p>
+        <div class="cifra">39 €</div>
+        <div class="pago">pago único</div>
+        <ul>
+          <li><b>La skill completa</b> para Claude Code o Codex</li>
+          <li><b>Guiones con gancho:</b> plantilla, fórmulas y ejemplos</li>
+          <li><b>Cualquier voz:</b> las de ElevenLabs o la tuya clonada</li>
+          <li><b>Estilo animado</b> propio, sin fotos de pago</li>
+          <li><b>Guía de instalación</b> paso a paso</li>
+        </ul>
+        <a class="btn borde ancho" href="#comprar-videos">Quiero Skill Vídeos</a>
+      </div>
+      <div class="plan top">
+        <div class="nombre">Piloto automático <span class="etq">El que uso yo</span></div>
+        <p class="desc">Los vídeos y además todo funcionando solo.</p>
+        <div class="cifra">89 €</div>
+        <div class="pago">pago único</div>
+        <ul>
+          <li><b>Todo lo de Skill Vídeos</b></li>
+          <li class="mas"><b>Busca virales</b> y crea los vídeos cada noche</li>
+          <li class="mas"><b>Publica solo</b> en Instagram y YouTube</li>
+          <li class="mas"><b>Responde</b> comentarios y mensajes</li>
+          <li class="mas"><b>Mide qué funciona</b> y lo repite</li>
+          <li class="mas"><b>Guía</b> para conectar tus cuentas</li>
+        </ul>
+        <a class="btn ancho" href="#comprar-piloto">Quiero el Piloto automático</a>
+      </div>
+    </div>
+    <p class="necesitas">🧰 <b style="color:var(--texto)">Qué necesitas:</b> tu IA (Claude Code o Codex, con un plan de pago) y ElevenLabs para la voz. Para publicar solo, tu app de Meta y una cuenta gratis de GitHub.</p>
   </div>
 </section>
 
@@ -225,44 +295,6 @@ footer a{color:var(--texto)}
   </div>
 </section>
 
-<section id="precios">
-  <div class="env centro">
-    <p class="antetitulo">Todo incluido</p>
-    <h2>Llévate tu skill <span class="lima">hoy.</span></h2>
-    <div class="planes">
-      <div class="plan">
-        <div class="nombre">Skill Vídeos</div>
-        <p class="desc">Para crear tus vídeos con tu IA.</p>
-        <div class="cifra">39 €</div>
-        <div class="pago">pago único</div>
-        <ul>
-          <li><b>La skill completa</b> para Claude Code o Codex</li>
-          <li><b>Guiones con gancho:</b> plantilla, fórmulas y ejemplos</li>
-          <li><b>Cualquier voz:</b> las de ElevenLabs o la tuya clonada</li>
-          <li><b>Estilo animado</b> propio, sin fotos de pago</li>
-          <li><b>Guía de instalación</b> paso a paso</li>
-        </ul>
-        <a class="btn borde ancho" href="#comprar-videos">Quiero Skill Vídeos</a>
-      </div>
-      <div class="plan top">
-        <div class="nombre">Piloto automático <span class="etq">El que uso yo</span></div>
-        <p class="desc">Los vídeos y además todo funcionando solo.</p>
-        <div class="cifra">89 €</div>
-        <div class="pago">pago único</div>
-        <ul>
-          <li><b>Todo lo de Skill Vídeos</b></li>
-          <li class="mas"><b>Busca virales</b> y crea los vídeos cada noche</li>
-          <li class="mas"><b>Publica solo</b> en Instagram y YouTube</li>
-          <li class="mas"><b>Responde</b> comentarios y mensajes</li>
-          <li class="mas"><b>Mide qué funciona</b> y lo repite</li>
-          <li class="mas"><b>Guía</b> para conectar tus cuentas</li>
-        </ul>
-        <a class="btn ancho" href="#comprar-piloto">Quiero el Piloto automático</a>
-      </div>
-    </div>
-    <p class="necesitas">🧰 <b style="color:var(--texto)">Qué necesitas:</b> tu IA (Claude Code o Codex, con un plan de pago) y ElevenLabs para la voz. Para publicar solo, tu app de Meta y una cuenta gratis de GitHub.</p>
-  </div>
-</section>
 
 <section>
   <div class="env centro">
@@ -286,7 +318,7 @@ footer a{color:var(--texto)}
   <p><a href="../privacidad.html">Privacidad</a> · <a href="../condiciones.html">Condiciones</a></p>
 </footer>
 
-<div class="barra"><a class="btn" href="#precios">Quiero la skill · desde 39 €</a></div>
+<div class="barra oculta" id="barra"><a class="btn" href="#precios">Quiero la skill · desde 39 €</a></div>
 
 <script>
 document.querySelectorAll('.vid').forEach(function(c){
@@ -308,6 +340,9 @@ document.querySelectorAll('.vid').forEach(function(c){
   function siguiente(){fases.forEach(function(x){x.classList.remove('on')});i=(i+1)%frases.length;escribir(frases[i],0)}
   escribir(frases[0],0);
 })();
+(function(){var b=document.getElementById('barra'),m=document.querySelector('.mini-planes');
+if(!('IntersectionObserver' in window)){b.classList.remove('oculta');return}
+new IntersectionObserver(function(e){var r=e[0];b.classList.toggle('oculta',r.isIntersecting||r.boundingClientRect.top>0)}).observe(m);})();
 </script>
 </body>
 </html>
